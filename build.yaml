@@ -1,0 +1,9 @@
+# Builds firmware for both halves on GitHub Actions.
+# (Older ZMK versions used board: nice_nano_v2)
+include:
+  - board: nice_nano//zmk
+    shield: tented41_left
+  - board: nice_nano//zmk
+    shield: tented41_right
+  - board: nice_nano//zmk
+    shield: settings_reset

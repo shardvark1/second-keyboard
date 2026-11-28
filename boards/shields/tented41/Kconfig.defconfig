@@ -1,0 +1,26 @@
+if SHIELD_TENTED41_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "Tented41"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_TENTED41_LEFT || SHIELD_TENTED41_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+if ZMK_BACKLIGHT
+
+config PWM
+    default y
+
+config LED_PWM
+    default y
+
+endif # ZMK_BACKLIGHT
+
+endif

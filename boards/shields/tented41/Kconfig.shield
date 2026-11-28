@@ -1,0 +1,5 @@
+config SHIELD_TENTED41_LEFT
+    def_bool $(shields_list_contains,tented41_left)
+
+config SHIELD_TENTED41_RIGHT
+    def_bool $(shields_list_contains,tented41_right)
