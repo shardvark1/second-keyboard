@@ -9,9 +9,9 @@
  *   F1     F2     @2     #3     $4     F6     F7     &7     *8     (9     F11    F12   
  *   ~`     Esc    !1     W      E      R      %5     ^6     U      I      O      )0     _-     +=    
  *   PgUp   Tab    Q      S      D      F      T      Y      J      K      L      P      {[     }]    
- *   PgDn   Ctrl   A      X      C      V      G      H      M      <,     >.     :;     "'     |\    
- *   Caps   Shift  Z      Ctrl   WIN    Alt    B      N      Alt    ?/     ←      ↓      ↑      →     
- *   Space  Del    Shift  Fn     Fn     Enter  Shift  Back  
+ *   PgDn   Ctrl   A      X      C      V      G      H      M      <,     >.     :;     ↑      "'    
+ *   Caps   Shift  Z      Ctrl   WIN    Alt    B      N      Alt    ?/     |\     ←      ↓      →     
+ *   Space  Del    Ctrl   Fn     Fn     Enter  Shift  Back  
  */
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
@@ -33,9 +33,9 @@
             &kp F1     &kp F2     &kp N2     &kp N3     &kp N4     &kp F6     &kp F7     &kp N7     &kp N8     &kp N9     &kp F11    &kp F12
             &kp GRAVE  &kp ESC    &kp N1     &kp W      &kp E      &kp R      &kp N5     &kp N6     &kp U      &kp I      &kp O      &kp N0     &kp MINUS  &kp EQUAL
             &kp PG_UP  &kp TAB    &kp Q      &kp S      &kp D      &kp F      &kp T      &kp Y      &kp J      &kp K      &kp L      &kp P      &kp LBKT   &kp RBKT
-            &kp PG_DN  &kp LCTRL  &kp A      &kp X      &kp C      &kp V      &kp G      &kp H      &kp M      &kp COMMA  &kp DOT    &kp SEMI   &kp SQT    &kp BSLH
-            &kp CAPS   &kp LSHFT  &kp Z      &kp LCTRL  &kp LGUI   &kp LALT   &kp B      &kp N      &kp RALT   &kp FSLH   &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT
-            &kp SPACE  &kp DEL    &kp LSHFT  &mo FN     &mo FN     &kp RET    &kp RSHFT  &kp BSPC
+            &kp PG_DN  &kp LCTRL  &kp A      &kp X      &kp C      &kp V      &kp G      &kp H      &kp M      &kp COMMA  &kp DOT    &kp SEMI   &kp UP     &kp SQT
+            &kp CAPS   &kp LSHFT  &kp Z      &kp LCTRL  &kp LGUI   &kp LALT   &kp B      &kp N      &kp RALT   &kp FSLH   &kp BSLH   &kp LEFT   &kp DOWN   &kp RIGHT
+            &kp SPACE  &kp DEL    &kp LCTRL  &mo FN     &mo FN     &kp RET    &kp RSHFT  &kp BSPC
             >;
         };
 
@@ -46,8 +46,8 @@
             &bt BT_SEL 0  &bt BT_SEL 1  &trans        &trans        &trans        &bt BT_CLR    &kp C_PREV    &trans        &trans        &trans        &kp C_VOL_DN  &kp C_VOL_UP
             &bootloader   &sys_reset    &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &sys_reset    &bootloader
             &trans        &out OUT_TOG  &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &kp PSCRN     &trans        &trans
-            &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans
-            &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &kp HOME      &kp PG_DN     &kp PG_UP     &kp END
+            &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &kp PG_UP     &trans
+            &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &kp HOME      &kp PG_DN     &kp END
             &trans        &kp INS       &trans        &trans        &trans        &trans        &trans        &kp DEL
             >;
         };
